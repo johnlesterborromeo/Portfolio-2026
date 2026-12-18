@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JB Borromeo | Portfolio</title>
+  <script>
+    document.documentElement.dataset.theme = localStorage.getItem("theme") === "dark" ? "dark" : "light";
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Mochiy+Pop+One&family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Main navigation">
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a class="brand" href="#home">PORTFOLIO</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Tech</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <g class="theme-icon-sun">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+          </g>
+          <path class="theme-icon-moon" d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"></path>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section home-about-section" id="home" aria-label="Home and About">
+      <div class="home-section">
+        <button class="home-portrait" type="button" aria-label="Show QR code" aria-pressed="false">
+          <span class="home-portrait-flipper">
+            <img class="home-portrait-image home-portrait-front" src="images/1x1.png" alt="Portrait of JB Borromeo">
+            <img class="home-portrait-image home-portrait-back" src="images/qr.jpg" alt="QR code for JB Borromeo" aria-hidden="true">
+          </span>
+        </button>
+        <div class="home-copy">
+          <h1>Hi, I'm Jb Borromeo</h1>
+          <p id="home-description">I'm a third-year BS Information Technology student and graphic designer who enjoys turning ideas into clear, purposeful visual experiences. I am also developing my skills in web and UI/UX design, combining creativity with technology to create engaging digital work.</p>
+          <div class="social-links" aria-label="Areas of focus and portfolio link">
+            <span class="profile-focus">Frontend</span>
+            <span class="profile-focus">UI/UX</span>
+            <a class="see-work-link text-action" href="#projects">
+              <span>See the work</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-anchor scroll-reveal" id="about">
+        <div class="about-container">
+          <div class="content-section-heading">
+            <span class="section-kicker">01 / Profile</span>
+            <h1>About</h1>
+          </div>
+          <div class="aboutme">
+            <div class="aboutme-copy">
+              <span class="aboutme-label">A little about me</span>
+              <h2 class="aboutme-intro">Curious about technology,<br> drawn to design.</h2>
+              <p>
+                I'm John Lester L. Borromeo, a third-year BS Information Technology
+                student with a strong passion for graphic design and visual
+                communication. I create thoughtful layouts and digital visuals
+                that combine creativity, clarity, and purpose. As I continue
+                my studies, I am expanding my skills in web and UI/UX design,
+                while building a professional portfolio of meaningful work.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section scroll-reveal" id="education" aria-label="Education">
+      <div class="education-container">
+        <div class="content-section-heading">
+          <span class="section-kicker">02 / Studies</span>
+          <h1>Education</h1>
+        </div>
+        <article class="education-card">
+          <div class="education-logo-frame">
+            <img class="education-logo" src="images/bcp_logo.png" alt="Bestlink College of the Philippines logo">
+          </div>
+          <div class="education-details">
+            <h3>Bestlink College of the&nbsp;Philippines</h3>
+            <p>BS Information Technology</p>
+          </div>
+          <div class="education-meta">
+            <span class="education-meta-label">Year</span>
+            <span class="education-meta-year">2024</span>
+            <span class="education-meta-location">Novaliches</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects-section scroll-reveal" id="projects" aria-label="Projects">
+      <div class="projects-header">
+        <span class="section-kicker section-kicker--centered">03 / Selected Work</span>
+        <h1 class="projects-heading">Projects</h1>
+      </div>
+      <article class="project-card" aria-labelledby="tasktrack-title">
+        <img class="project-image" src="images/TaskTrack.png" alt="TaskTrack task tracking system">
+        <div class="project-details">
+          <h2 id="tasktrack-title">TaskTrack</h2>
+          <p>TaskTrack is a personal task tracking system designed to organize my tasks, ideas, and daily activities in one place. It helps me stay organized, keep track of my progress, manage deadlines, and avoid forgetting important things.</p>
+          <div class="project-tech">
+            <ul class="project-tech-list" aria-label="Technologies used">
+              <li class="skill-php"><i class="fa-brands fa-php" aria-hidden="true"></i><span>PHP</span></li>
+              <li class="skill-javascript"><i class="fa-brands fa-js" aria-hidden="true"></i><span>JavaScript</span></li>
+              <li class="skill-css"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i><span>CSS</span></li>
+              <li class="skill-html"><i class="fa-brands fa-html5" aria-hidden="true"></i><span>HTML</span></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      <article class="project-card graphic-design-card" aria-labelledby="graphic-design-title">
+        <div class="graphic-slideshow" aria-label="Graphic design slideshow">
+          <div class="graphic-slideshow-viewport">
+            <div class="graphic-slideshow-track">
+              <div class="graphic-slide">
+                <img src="images/canva2.png" alt="Graphic design work 2">
+              </div>
+              <div class="graphic-slide">
+                <img src="images/canva3.png" alt="Graphic design work 3">
+              </div>
+              <div class="graphic-slide">
+                <img src="images/Matcha.png" alt="Matcha graphic design">
+              </div>
+            </div>
+            <button class="slideshow-control slideshow-control--previous" type="button" aria-label="Previous design">
+              <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <button class="slideshow-control slideshow-control--next" type="button" aria-label="Next design">
+              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="slideshow-dots" aria-label="Choose a design">
+            <button type="button" aria-label="Show graphic design work 2" aria-pressed="false"></button>
+            <button type="button" aria-label="Show graphic design work 3" aria-pressed="false"></button>
+            <button type="button" aria-label="Show Matcha graphic design" aria-pressed="true"></button>
+          </div>
+        </div>
+        <div class="project-details">
+          <h2 id="graphic-design-title">Graphic Design</h2>
+          <p>My graphic design works showcase my creativity and passion for visual design, featuring different layouts, styles, and concepts created using my design skills.</p>
+          <button class="viewer-toggle text-action" type="button" aria-expanded="false" aria-controls="graphic-gallery">
+            <span>Take a look</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10"></path>
+            </svg>
+          </button>
+        </div>
+      </article>
+      <section class="graphic-gallery" id="graphic-gallery" aria-labelledby="graphic-gallery-title" hidden>
+        <div class="graphic-gallery-header">
+          <button class="graphic-gallery-close" type="button">Close</button>
+          <h2 id="graphic-gallery-title">Graphic Design Works</h2>
+          <p>Select an image to view it larger.</p>
+        </div>
+        <div class="graphic-gallery-grid">
+          <button class="gallery-image-button" type="button" aria-label="View graphic design work 1 larger">
+            <img src="images/canva1.png" alt="Graphic design work 1" width="2268" height="2268" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View graphic design work 2 larger">
+            <img src="images/canva2.png" alt="Graphic design work 2" width="2268" height="2268" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View graphic design work 3 larger">
+            <img src="images/canva3.png" alt="Graphic design work 3" width="2268" height="2268" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View Matcha graphic design larger">
+            <img src="images/Matcha.png" alt="Matcha graphic design" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View banner design 1 larger">
+            <img src="images/banner1.png" alt="Banner design 1" width="9216" height="3456" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View banner design 2 larger">
+            <img src="images/banner2.png" alt="Banner design 2" width="9216" height="3456" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View banner design 3 larger">
+            <img src="images/banner3.png" alt="Banner design 3" width="9216" height="3456" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View banner design 4 larger">
+            <img src="images/banner4.png" alt="Banner design 4" width="5760" height="2304" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View banner design 5 larger">
+            <img src="images/banner5.png" alt="Banner design 5" width="981" height="363" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View Call of Duty Mobile design 1 larger">
+            <img src="images/codm1.jpg" alt="Call of Duty Mobile graphic design 1" width="2560" height="1440" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View Call of Duty Mobile design 2 larger">
+            <img src="images/codm2.png" alt="Call of Duty Mobile graphic design 2" width="6912" height="3456" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View Call of Duty Mobile design 4 larger">
+            <img src="images/codm4.png" alt="Call of Duty Mobile graphic design 4" width="11520" height="3456" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View Call of Duty Mobile design 5 larger">
+            <img src="images/codm5.png" alt="Call of Duty Mobile graphic design 5" width="9216" height="3456" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View Call of Duty Mobile design 6 larger">
+            <img src="images/codm6.png" alt="Call of Duty Mobile graphic design 6" width="500" height="500" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View graphic design work 4 larger">
+            <img src="images/Graphic1.png" alt="Graphic design work 4" width="540" height="730" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View gaming logo design 1 larger">
+            <img src="images/ign1.jpg" alt="Gaming logo design 1" width="1080" height="1069" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View gaming logo design 2 larger">
+            <img src="images/ign2.jpg" alt="Gaming logo design 2" width="1080" height="1067" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View gaming logo design 3 larger">
+            <img src="images/ign3.jpg" alt="Gaming logo design 3" width="1079" height="1043" loading="lazy">
+          </button>
+          <button class="gallery-image-button" type="button" aria-label="View gaming logo design 4 larger">
+            <img src="images/ign4.jpg" alt="Gaming logo design 4" width="1080" height="1111" loading="lazy">
+          </button>
+        </div>
+      </section>
+    </section>
+
+    <dialog class="image-lightbox" aria-label="Expanded graphic design work">
+      <button class="lightbox-close" type="button" aria-label="Close image viewer">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <img src="" alt="">
+    </dialog>
+
+    <section class="section skills-section scroll-reveal" id="skills" aria-label="Tech Stack">
+      <div class="tech-stack-header">
+        <span class="section-kicker section-kicker--centered">04 / Toolkit</span>
+        <h1>Tech Stack</h1>
+      </div>
+      <div class="skills-carousel">
+        <div class="skill-lane" role="group" aria-label="Web and JavaScript technologies">
+          <div class="skills-track">
+            <div class="skill-sequence">
+              <ul class="skill-group">
+                <li class="skill-item skill-html">
+                  <span class="skill-icon"><i class="fa-brands fa-html5" aria-hidden="true"></i></span>
+                  <span class="skill-name">HTML</span>
+                </li>
+                <li class="skill-item skill-css">
+                  <span class="skill-icon"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i></span>
+                  <span class="skill-name">CSS</span>
+                </li>
+                <li class="skill-item skill-javascript">
+                  <span class="skill-icon"><i class="fa-brands fa-js" aria-hidden="true"></i></span>
+                  <span class="skill-name">JavaScript</span>
+                </li>
+                <li class="skill-item skill-node">
+                  <span class="skill-icon"><i class="fa-brands fa-node-js" aria-hidden="true"></i></span>
+                  <span class="skill-name">Node.js</span>
+                </li>
+                <li class="skill-item skill-react">
+                  <span class="skill-icon"><i class="fa-brands fa-react" aria-hidden="true"></i></span>
+                  <span class="skill-name">React</span>
+                </li>
+                <li class="skill-item skill-typescript">
+                  <span class="skill-icon skill-icon--typescript" aria-hidden="true"><span>TS</span></span>
+                  <span class="skill-name">TypeScript</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="skill-lane skill-lane--reverse" role="group" aria-label="Backend and database tools">
+          <div class="skills-track">
+            <div class="skill-sequence">
+              <ul class="skill-group">
+                <li class="skill-item skill-php">
+                  <span class="skill-icon"><i class="fa-brands fa-php" aria-hidden="true"></i></span>
+                  <span class="skill-name">PHP</span>
+                </li>
+                <li class="skill-item skill-mysql">
+                  <span class="skill-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
+                  <span class="skill-name">MySQL</span>
+                </li>
+                <li class="skill-item skill-xampp">
+                  <span class="skill-icon"><i class="fa-solid fa-server" aria-hidden="true"></i></span>
+                  <span class="skill-name">XAMPP</span>
+                </li>
+                <li class="skill-item skill-sqlyog">
+                  <span class="skill-icon"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i></span>
+                  <span class="skill-name">SQLyog</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="skill-lane" role="group" aria-label="Design and development tools">
+          <div class="skills-track">
+            <div class="skill-sequence">
+              <ul class="skill-group">
+                <li class="skill-item skill-github">
+                  <span class="skill-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+                  <span class="skill-name">GitHub</span>
+                </li>
+                <li class="skill-item skill-vscode">
+                  <span class="skill-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+                  <span class="skill-name">VS Code</span>
+                </li>
+                <li class="skill-item skill-figma">
+                  <span class="skill-icon"><i class="fa-brands fa-figma" aria-hidden="true"></i></span>
+                  <span class="skill-name">Figma</span>
+                </li>
+                <li class="skill-item skill-canva">
+                  <span class="skill-icon"><i class="fa-solid fa-paintbrush" aria-hidden="true"></i></span>
+                  <span class="skill-name">Canva</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section scroll-reveal" id="contact" aria-label="Contact">
+      <div class="contact-header">
+        <span class="section-kicker contact-kicker">05 / Contact</span>
+      </div>
+      <div class="contact-container">
+        <!-- Contact Information Column -->
+        <div class="contact-info">
+          <h2>Let's Connect</h2>
+          <div class="contact-details-list">
+            <div class="contact-detail-item">
+              <span class="detail-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3.5" y="5.5" width="17" height="13" rx="2"></rect>
+                  <path d="m4.5 7 7.5 6 7.5-6"></path>
+                </svg>
+              </span>
+              <div class="detail-content">
+                <span class="detail-label">Email</span>
+                <div class="email-copy-wrapper">
+                  <button type="button" class="detail-link email-copy-trigger" id="copyEmailBtn" aria-label="Copy email address to clipboard" title="Click to copy email address">johnlesterborromeo62@gmail.com</button>
+                  <span class="email-copy-status" id="copyTooltip" role="status" aria-live="polite"></span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="contact-social-box">
+            <div class="contact-social-links">
+              <a href="https://github.com/johnlesterborromeo" target="_blank" rel="noopener noreferrer" class="social-chip social-chip--github" aria-label="GitHub Profile">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub</span>
+              </a>
+              <a href="https://www.facebook.com/profile.php?id=61596547371800" target="_blank" rel="noopener noreferrer" class="social-chip social-chip--facebook" aria-label="Facebook Profile">
+                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                <span>Facebook</span>
+              </a>
+              <a href="https://www.instagram.com/jeybeee.0/" target="_blank" rel="noopener noreferrer" class="social-chip social-chip--instagram" aria-label="Instagram Profile">
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                <span>Instagram</span>
+              </a>
+              <a href="https://x.com/Jbcntlss_" target="_blank" rel="noopener noreferrer" class="social-chip social-chip--x" aria-label="X Profile">
+                <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                <span>X</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <a href="#home" class="brand">PORTFOLIO</a>
+        <p>Jb Borromeo</p>
+      </div>
+      <p class="footer-copyright">© 2026 John Lester L. Borromeo. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="javascript/script.js"></script>
+</body>
+</html>
